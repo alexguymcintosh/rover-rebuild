@@ -30,7 +30,7 @@ below use placeholders — fill in your own.
    - **Hostname:** `roverpi`
    - **Enable SSH** → *Use password authentication* (or paste your SSH **public key** — more secure,
      and means no password prompts).
-   - **Username:** `harry`   **Password:** *(choose one — record it in `credentials.local.md`)*
+   - **Username:** `rover`   **Password:** *(set it — record the real value in `credentials.local.md`, not here)*
    - **Configure wireless LAN:**
      - **SSID:** `<YOUR_HOME_WIFI_SSID>`
      - **Password:** `<YOUR_HOME_WIFI_PASSWORD>`
@@ -55,17 +55,17 @@ below use placeholders — fill in your own.
 On the desktop, on the same home Wi-Fi:
 
 ```bash
-ssh harry@roverpi.local
+ssh rover@roverpi.local
 ```
 
 If `roverpi.local` doesn't resolve, find the Pi's IP in your **router's device list** (look for
 `roverpi`) and use it:
 
 ```bash
-ssh harry@10.0.0.XXX
+ssh rover@10.0.0.XXX
 ```
 
-First time: type `yes` to trust the host, then harry's password (or none, if you used a key).
+First time: type `yes` to trust the host, then the `rover` password (or none, if you used a key).
 
 Make `roverpi.local` reliable from then on:
 

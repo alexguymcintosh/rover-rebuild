@@ -5,7 +5,7 @@ Never commit real secrets. `credentials.local.md` is in `.gitignore`.
 | Setting | Value |
 |---|---|
 | Pi hostname | `roverpi` |
-| Pi user | `harry` |
+| Pi user | `rover` |
 | Pi password | `<set at flash time>` |
 | Home Wi-Fi SSID | `<your home wifi name>` |
 | Home Wi-Fi password | `<your home wifi password>` |
